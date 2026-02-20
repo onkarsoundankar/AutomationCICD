@@ -1,0 +1,8 @@
+onkaracademy/AbstractComponents/AbstractComponent.class
+onkaracademy/pageobjects/LandingPage.class
+onkaracademy/pageobjects/CheckoutPage.class
+onkaracademy/pageobjects/OrderPage.class
+onkaracademy/pageobjects/ConfirmationPage.class
+onkaracademy/pageobjects/CartPage.class
+onkaracademy/resources/ExtentReporterNG.class
+onkaracademy/pageobjects/ProductCatalogue.class
